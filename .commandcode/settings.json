@@ -18,7 +18,9 @@
       "Shell(set:*)",
       "Shell(git:*)",
       "Shell(npx eas build:list --platform android --limit 3 2 >& 1)",
-      "Shell(npx expo doctor 2 >& 1)"
+      "Shell(npx expo doctor 2 >& 1)",
+      "Shell(node -e JSON.parse(require('fs').readFileSync('package.json','utf8')); console.log('Valid JSON') 2 >& 1)",
+      "Shell(node -e const stdin=require('fs').readFileSync('/dev/stdin','utf8'); const pkg=stdin.slice(stdin.indexOf('{')); JSON.parse(pkg); console.log('Committed JSON valid') 2 >& 1)"
     ],
     "deny": [],
     "defaultMode": "default"
