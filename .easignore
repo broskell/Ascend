@@ -1,0 +1,17 @@
+node_modules
+.expo
+dist
+.git
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build
+coverage
+tests
+scripts
+# Exclude parent-level sibling directories if EAS walks up
+../*
+!../.gitignore
