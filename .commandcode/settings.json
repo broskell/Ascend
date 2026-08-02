@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "powershell",
+      "Shell(type:*)",
+      "Shell(cmd:*)",
+      "Shell(dir:*)",
+      "Shell(npm:*)",
+      "Shell(npx tsc --noEmit 2 >& 1)",
+      "Shell(findstr:*)",
+      "Shell(del:*)",
+      "Shell(npx jest --passWithNoTests 2 >& 1)",
+      "Shell(npx eas init 2 >& 1)",
+      "Shell(npx eas init --force 2 >& 1)",
+      "Shell(npx eas project:info 2 >& 1)",
+      "Shell(node scripts/create-assets.js 2 >& 1)",
+      "Shell(npx eas build --platform android --profile preview --non-interactive 2 >& 1)",
+      "Shell(set:*)",
+      "Shell(git:*)",
+      "Shell(npx eas build:list --platform android --limit 3 2 >& 1)"
+    ],
+    "deny": [],
+    "defaultMode": "default"
+  }
+}

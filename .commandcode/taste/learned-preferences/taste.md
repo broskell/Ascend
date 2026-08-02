@@ -1,0 +1,39 @@
+# Learned Preferences
+- Prefers React Native (Expo) with TypeScript for mobile applications. Confidence: 0.9
+- Prefers local-first, offline-first architecture with SQLite + Drizzle ORM for single-user apps — avoids unnecessary complexity (e.g., WatermelonDB). Confidence: 0.9
+- Prefers Tailwind CSS (NativeWind for React Native) for styling, configured with dark mode first. Confidence: 0.9
+- Prefers Zustand for ephemeral UI state management, separate from persistence layer. Confidence: 0.9
+- Prefers feature-based module structure (features/ with screens, components, hooks, services per module). Confidence: 0.8
+- Prefers file-based routing via expo-router (tabs + stacks pattern). Confidence: 0.8
+- Prefers dark mode first, minimal, premium design — no gradients, no neon, rounded corners, lots of whitespace, smooth transitions. Confidence: 0.9
+- Values privacy deeply — biometric lock, encrypted local database, offline-first, no analytics/tracking, hidden app-switcher preview, encrypted exports. Confidence: 0.95
+- Prefers thorough architecture planning before any code is written — detailed plan, review, approval, then implementation. Confidence: 0.9
+- Does not want git commits or pushes performed without explicit permission. Confidence: 0.95
+- Prefers deterministic rule engines alongside (and feeding into) AI — not purely probabilistic AI for critical recommendations. Confidence: 0.85
+- Prefers feature flags for gating experimental or phase-deferred modules, keeping code in the bundle but toggled. Confidence: 0.8
+- Prefers exploring sibling/related projects for reusable patterns before starting from scratch. Confidence: 0.7
+- Prefers background job scheduler pattern for periodic tasks (reminders, backups, analytics refresh) rather than scattered timers. Confidence: 0.75
+- Prefers AI context to be intent-classified and minimal (not dumping all user data into prompts) — keyword-based intent routing before prompt assembly. Confidence: 0.8
+- Prefers pre-computed analytics cache consumed by charts, rules, and AI, rather than redundant per-consumer queries. Confidence: 0.8
+- Prefers strict Repository → Service → Engine → UI layering — feature screens must never query the database directly; all data access goes through repositories, then services, then engines before reaching UI. Confidence: 0.85
+- Prefers async/await over .then() promise chains for all data-access code — Drizzle queries, service methods, and repository calls all use await. Confidence: 0.9
+- Prefers complete, production-quality implementations in every phase — no placeholders, no TODOs, no fake data, no mock components. Screens must be fully usable with real database-backed functionality. Confidence: 0.85
+- Prefers seed data (real database entries inserted at startup) rather than hardcoded mock data in UI components when bootstrapping an app's initial state. Confidence: 0.7
+- Prefers systematic phase-gate verification before proceeding to the next development phase — verify every feature, CRUD operation, navigation route, database table, repository, service, screen, notification, chart, and calculation. Do not assume anything works. Confidence: 0.85
+- Prefers structured verification reports using ✅ (fully implemented), ⚠ (partially implemented), ❌ (missing) status markers, organized by subsystem (database, repositories, services, engines, screens, navigation). Confidence: 0.8
+- Prefers every database table to be actively wired to at least one feature — no dead schema allowed; unused tables must be connected or removed. Confidence: 0.75
+- Prefers automated unit tests for critical business logic — repositories, services, rule engines, analytics engines, readiness calculations, and utility functions — using Jest with ts-jest. Confidence: 0.75
+- Prefers performance optimization as an explicit QA step — checks for slow renders, unnecessary re-renders, memory leaks, large queries, and repeated database reads (N+1 patterns) before considering a phase complete. Confidence: 0.7
+- Prefers code cleanliness as part of stabilization — removing dead code, unused imports, unused components, unused repositories, duplicate logic, duplicate queries, and duplicate utilities before proceeding to the next phase. Confidence: 0.7
+- Prefers database schema stability during stabilization phases — only modify the schema if absolutely necessary to fix a bug; do not redesign tables as part of QA. Confidence: 0.7
+- AI responses must be grounded in the user's actual stored data, never generic fitness advice — every answer must reference real metrics from the database. Confidence: 0.9
+- AI recommendations must include explainability — reason, metrics used, confidence level, and relevant historical trends. Never invent reasons or fabricate numbers. Confidence: 0.85
+- AI must follow safety guardrails — never diagnose diseases, never recommend unsafe diets, never replace medical advice, and clearly state uncertainty when data is insufficient. Confidence: 0.85
+- Prefers EAS Build for Android release engineering — eas.json with dev (APK), preview (APK), and production (AAB) profiles; app.json with expo-router, expo-sqlite, expo-local-authentication, expo-notifications, and expo-task-manager plugins registered. Confidence: 0.85
+- Prefers react-native-reanimated for screen transitions and micro-animations — entering/exiting animations (SlideInRight, SlideOutLeft, FadeIn, FadeOut) rather than LayoutAnimation or plain Animated API. Confidence: 0.8
+- Prefers SafeAreaView from react-native-safe-area-context on every screen, with explicit edge configuration (e.g., edges={["top"]} or ["top", "bottom"]) rather than relying on ScrollView padding alone. Confidence: 0.75
+- Prefers haptic feedback for key user interactions — workout/habit/task completion, button confirmations, achievement unlocks, errors, success states, and navigation. Confidence: 0.75
+- Prefers a multi-step onboarding flow presented as a modal via expo-router before the main app experience, collecting name, body metrics, goals, training experience, nutrition preferences, reminders, and showing a summary before committing to the database. Confidence: 0.7
+- Prefers production readiness scorecards for final release review — per-category scores out of /100 (Architecture, UI/UX, Performance, Security, AI Quality, Database, Accessibility, Overall), a bug table with Bug, Severity, and Fixed columns, strengths and noted-items per category, and an explicit Approved/Blocked verdict with reasoning. Distinct from the ✅/⚠/❌ phase-gate verification format used during development. Confidence: 0.75
+- Prefers fixing all automatically-fixable issues immediately during the audit pass rather than cataloguing them for later — if a bug can be fixed right then (unused imports, N+1 queries, mock/fake data, array-index React keys, dead code), fix it during review. Only leave truly complex or architectural issues for follow-up. Confidence: 0.7
+- Prefers conducting production readiness reviews through a multi-role persona lens — simultaneously acting as Senior React Native Engineer, Senior UI/UX Designer, Senior QA Engineer, Senior Performance Engineer, Senior Security Engineer, and Senior Product Designer — rather than reviewing sequentially. Confidence: 0.7
