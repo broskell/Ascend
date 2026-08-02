@@ -12,6 +12,4 @@ web-build
 coverage
 tests
 scripts
-# Exclude parent-level sibling directories if EAS walks up
-../*
-!../.gitignore
+.commandcode

@@ -17,7 +17,8 @@
       "Shell(npx eas build --platform android --profile preview --non-interactive 2 >& 1)",
       "Shell(set:*)",
       "Shell(git:*)",
-      "Shell(npx eas build:list --platform android --limit 3 2 >& 1)"
+      "Shell(npx eas build:list --platform android --limit 3 2 >& 1)",
+      "Shell(npx expo doctor 2 >& 1)"
     ],
     "deny": [],
     "defaultMode": "default"
