@@ -23,7 +23,8 @@
       "Shell(node -e const stdin=require('fs').readFileSync('/dev/stdin','utf8'); const pkg=stdin.slice(stdin.indexOf('{')); JSON.parse(pkg); console.log('Committed JSON valid') 2 >& 1)",
       "Shell(grep:*)",
       "Shell(Remove-Item:*)",
-      "Shell(cd \"C:\\Users\\Kellampalli Saathvik\\OneDrive\\Documents\\MyExclusive\\Ascend\" && rmdir /s /q node_modules 2>nul & del /q package-lock.json 2>nul & echo \"Cleaned\")"
+      "Shell(cd \"C:\\Users\\Kellampalli Saathvik\\OneDrive\\Documents\\MyExclusive\\Ascend\" && rmdir /s /q node_modules 2>nul & del /q package-lock.json 2>nul & echo \"Cleaned\")",
+      "Shell(npx eas build:list --platform android --limit 1 2 >& 1)"
     ],
     "deny": [],
     "defaultMode": "default"
